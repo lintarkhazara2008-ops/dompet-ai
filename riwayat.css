@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background: #f0f4f8;
+    padding: 1rem;
+}
+
+.container {
+    max-width: 480px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.kembali {
+    background: #f1f5f9;
+    color: #1e293b;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+h2 {
+    color: #2563eb;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.ringkas {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+.masuk { color: #16a34a; font-weight: bold; }
+.keluar { color: #ef4444; font-weight: bold; }
+.saldo { color: #2563eb; font-weight: bold; }
+
+.daftar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.kartu {
+    padding: 1rem;
+    border-radius: 10px;
+    border-left: 4px solid;
+    background: #f8fafc;
+}
+
+.kartu.masuk { border-left-color: #16a34a; }
+.kartu.keluar { border-left-color: #ef4444; }
+
+.judul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.3rem;
+}
+
+.uang { font-weight: bold; font-size: 1.05rem; }
+.waktu { font-size: 0.8rem; color: #64748b; margin-top: 0.5rem; }
+.kategori { display: inline-block; font-size: 0.75rem; padding: 0.2rem 0.5rem; border-radius: 4px; background: #e2e8f0; margin-top: 0.3rem; }
